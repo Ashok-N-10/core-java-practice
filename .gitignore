@@ -1,0 +1,31 @@
+# Java compiled output
+bin/
+out/
+target/
+*.class
+
+# Eclipse configuration
+.classpath
+.project
+.settings/
+.metadata/
+
+# IntelliJ IDEA configuration
+.idea/
+*.iml
+
+# VS Code configuration
+.vscode/
+
+# macOS system files
+.DS_Store
+
+# Logs
+*.log
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
